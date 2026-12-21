@@ -221,10 +221,10 @@ margin: -3rem;}
 .left #fund {
   align-self: center;
 }
-.left p{margin: -5rem;}
-h3{text-align: center;
-font-size: 32px;
-margin: 6rem;}
+.h3fund{margin: 5rem;
+  position: relative;
+left: 40px;
+font-size: 32px;}
 .homepage h2{font-size: 35px;
 text-align: center;
 margin: 6rem;}
@@ -232,7 +232,6 @@ margin: 6rem;}
 grid-column: 1/-1;}
 .right{display: grid;
 grid-column: 2/3;
-margin: 2rem;
 justify-content: end;}
 .main p{font-size: 20px;
 line-height: 1.5;}
@@ -243,6 +242,7 @@ height: auto;
 border: var(--color-secondary) 5px dashed;
 transition: border-color 0.2s ease;
 }
+.left p{margin: -2rem}
 img{border-radius: 49%;
 background-color:#3c5f1a;
 padding: .7rem;}
@@ -300,6 +300,35 @@ button:hover{background-color: #192e06;
     box-shadow: 0 12px 32px #00000059;
     cursor: pointer !important;
 color: rgb(255, 255, 255);}
+
+.form{  position: relative;
+  top: 0px;
+  left: 10rem;
+display: block;
+cursor: pointer !important;
+padding: 30px 30px;
+width: 240px;
+font-size: 24px;
+margin: 10px 10px;
+width: 140px;
+align-self: center;
+color: black;
+font-size: 15px;
+border-radius: 1rem;
+   background:#3c5f1a;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    color: #e0e6ed;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);}
+    .form:hover{background-color: #192e06;
+    border-color: rgba(255, 255, 255, 0.35);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px #00000059;
+    cursor: pointer !important;
+color: rgb(255, 255, 255);}
+.form a{font-size: 30px;}
 /*Scroll Fade*/
 
 /*Recipients*/
@@ -319,7 +348,9 @@ margin: 4rem;}
 padding: 1rem; 
 text-align: center;
 font-size: 40px;}
-.apply h3{text-align: left;}
+.apply h3{text-align: left;
+font-size: 30px;}
+h3{margin: 3rem;}
 
 .apply p{font-size: 22px;
   line-height: 3rem;
